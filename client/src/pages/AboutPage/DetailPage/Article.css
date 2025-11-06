@@ -1,0 +1,80 @@
+/* Định dạng tổng thể cho bài viết */
+.article-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+/* Tiêu đề */
+.article-content h2 {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+/* Đoạn văn */
+.article-content p {
+  font-size: 15px;
+  text-align: justify;
+  line-height: 1.8;
+}
+
+/* Hình ảnh */
+.article-content img {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  margin: 16px 0;
+}
+
+/* Video */
+.article-content video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  margin: 16px 0;
+  border-radius: 8px;
+}
+
+/* Danh sách */
+.article-content ul {
+  padding: 0px 24px;
+  font-size: 15px;
+  list-style-type: disc;
+}
+
+.article-content ul li {
+  margin: 6px 0;
+}
+
+/* Liên kết */
+.article-content a {
+  color: #07689f;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.article-content a:hover {
+  text-decoration: underline;
+}
+
+/* Iframe Video */
+.iframe-container {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  margin: 16px 0;
+}
+
+.iframe-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.custom-blockquote {
+  border-left: 4px solid #f17458;
+  padding-left: 1em;
+  color: #f17458;
+}
